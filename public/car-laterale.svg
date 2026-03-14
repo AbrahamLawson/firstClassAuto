@@ -1,0 +1,19 @@
+<svg viewBox="0 0 100 160" xmlns="http://www.w3.org/2000/svg">
+  <!-- Car body -->
+  <ellipse cx="50" cy="80" rx="30" ry="65" fill="#2d2d2d"/>
+  <!-- Mirrors (GREEN - lateral selected) -->
+  <ellipse cx="18" cy="60" rx="5" ry="8" fill="#3DD343"/>
+  <ellipse cx="82" cy="60" rx="5" ry="8" fill="#3DD343"/>
+  <!-- Front lights -->
+  <ellipse cx="35" cy="145" rx="8" ry="5" fill="#fff"/>
+  <ellipse cx="65" cy="145" rx="8" ry="5" fill="#fff"/>
+  <!-- Rear lights -->
+  <ellipse cx="35" cy="20" rx="8" ry="5" fill="#fff"/>
+  <ellipse cx="65" cy="20" rx="8" ry="5" fill="#fff"/>
+  <!-- Windshield -->
+  <path d="M 30 115 Q 50 100 70 115 L 65 130 Q 50 125 35 130 Z" fill="#fff"/>
+  <!-- Roof -->
+  <rect x="32" y="65" width="36" height="35" rx="3" fill="#fff"/>
+  <!-- Rear window (GREEN - selected) -->
+  <path d="M 35 30 Q 50 40 65 30 L 68 50 Q 50 55 32 50 Z" fill="#3DD343"/>
+</svg>
